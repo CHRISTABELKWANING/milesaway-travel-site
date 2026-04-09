@@ -34,6 +34,8 @@ Many travel websites are cluttered or difficult to navigate. This project focuse
 - Connect to a backend for real data
 
 ## Live Demo
+https://milesaway-travel-site.vercel.app
+
 
 
 ## Author
